@@ -1,0 +1,162 @@
+{
+  "clinic_details": {
+    "name": "HealthCare Plus Clinic",
+    "location": {
+      "address": "123 Medical Center Drive, Suite 456, Healthcare City, HC 12345",
+      "directions": "Located in the Medical Plaza building, accessible via elevator to 4th floor. The building is adjacent to the main hospital with clear signage.",
+      "landmarks": "Next to CVS Pharmacy, across from Memorial Hospital parking garage"
+    },
+    "parking": {
+      "availability": "Free parking available in the Medical Plaza garage",
+      "location": "Underground parking garage with elevator access to clinic floor",
+      "validation": "Parking is complimentary for all patients - no validation needed",
+      "alternative": "Street parking available on Medical Center Drive (2-hour limit)"
+    },
+    "hours_of_operation": {
+      "monday": "8:00 AM - 6:00 PM",
+      "tuesday": "8:00 AM - 6:00 PM", 
+      "wednesday": "8:00 AM - 6:00 PM",
+      "thursday": "8:00 AM - 6:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 2:00 PM",
+      "sunday": "Closed",
+      "holidays": "Closed on major holidays - check website for holiday schedule"
+    },
+    "contact": {
+      "main_phone": "(555) 123-4567",
+      "appointment_line": "(555) 123-4567",
+      "urgent_care": "(555) 123-4568",
+      "email": "appointments@healthcareplus.com",
+      "website": "www.healthcareplus.com"
+    }
+  },
+  "insurance_and_billing": {
+    "accepted_insurance": [
+      "Blue Cross Blue Shield (all plans)",
+      "Aetna",
+      "Cigna",
+      "UnitedHealthcare",
+      "Medicare",
+      "Medicaid", 
+      "Humana",
+      "Kaiser Permanente (out-of-network)",
+      "Tricare"
+    ],
+    "payment_methods": [
+      "Insurance copayment",
+      "Cash",
+      "Credit cards (Visa, MasterCard, American Express)",
+      "Debit cards",
+      "HSA/FSA cards",
+      "Check",
+      "Payment plans available for larger balances"
+    ],
+    "billing_policies": {
+      "copay": "Copayment due at time of visit",
+      "deductible": "Patients responsible for deductible amounts before insurance coverage",
+      "uninsured": "Self-pay rates available - 20% discount for payment at time of service",
+      "payment_plans": "Interest-free payment plans available for balances over $200",
+      "billing_questions": "Contact billing department at (555) 123-4569",
+      "statements": "Monthly statements mailed for outstanding balances"
+    }
+  },
+  "visit_preparation": {
+    "required_documents": [
+      "Valid photo ID (driver's license, passport, state ID)",
+      "Insurance card (both sides)",
+      "List of current medications with dosages",
+      "Previous medical records (if first visit)",
+      "Referral letter (if required by insurance)"
+    ],
+    "first_visit_procedures": {
+      "arrive_early": "Please arrive 15 minutes early to complete paperwork",
+      "registration": "Complete patient registration forms",
+      "insurance_verification": "Insurance will be verified at check-in",
+      "medical_history": "Detailed medical history will be reviewed",
+      "vitals": "Basic vitals (blood pressure, weight, temperature) will be taken"
+    },
+    "what_to_bring": {
+      "medications": "All current prescription medications in original bottles",
+      "supplements": "List of vitamins and supplements",
+      "medical_devices": "Inhalers, glucose monitors, etc. if applicable", 
+      "insurance_card": "Current insurance card",
+      "payment": "Copayment or payment method",
+      "medical_records": "Previous test results, x-rays, or specialist reports"
+    },
+    "forms": {
+      "online": "Forms can be completed online at www.healthcareplus.com/forms",
+      "arrive_early": "Or arrive 15 minutes early to complete in office",
+      "required_forms": ["Patient registration", "Medical history", "Insurance information", "HIPAA consent"]
+    }
+  },
+  "policies": {
+    "cancellation_policy": {
+      "notice_required": "24 hours advance notice required for cancellations",
+      "no_show_fee": "$50 fee for missed appointments without 24-hour notice",
+      "multiple_no_shows": "Multiple no-shows may result in dismissal from practice",
+      "how_to_cancel": "Cancel by calling (555) 123-4567 or through patient portal"
+    },
+    "late_arrival_policy": {
+      "grace_period": "15-minute grace period for late arrivals",
+      "rescheduling": "Appointments more than 15 minutes late may need to be rescheduled",
+      "wait_time": "Late arrivals may experience longer wait times",
+      "same_day": "We'll do our best to accommodate but cannot guarantee same-day reschedule"
+    },
+    "covid_protocols": {
+      "screening": "Health screening questions at check-in",
+      "masks": "Masks optional but recommended in clinical areas",
+      "symptoms": "Do not come if you have COVID symptoms - call for telehealth options",
+      "waiting_room": "Social distancing maintained in waiting areas",
+      "sanitization": "Enhanced cleaning protocols in all patient areas"
+    },
+    "prescription_refills": {
+      "process": "Call 48 hours in advance for prescription refills",
+      "pharmacy": "We can send prescriptions directly to your preferred pharmacy",
+      "controlled_substances": "Controlled substances require in-person visit",
+      "timing": "Allow 24-48 hours for refill processing"
+    },
+    "test_results": {
+      "delivery": "Results available through patient portal within 3-5 business days",
+      "urgent_results": "Urgent results will be called within 24 hours",
+      "normal_results": "Normal results posted to portal with brief explanation",
+      "follow_up": "Follow-up appointments scheduled for abnormal results requiring discussion"
+    }
+  },
+  "services": {
+    "appointment_types": {
+      "general_consultation": {
+        "duration": "30 minutes",
+        "description": "Routine check-ups, general health concerns, preventive care"
+      },
+      "follow_up": {
+        "duration": "15 minutes", 
+        "description": "Follow-up visits for ongoing conditions, medication checks"
+      },
+      "physical_exam": {
+        "duration": "45 minutes",
+        "description": "Annual physical exams, comprehensive health assessment"
+      },
+      "specialist_consultation": {
+        "duration": "60 minutes",
+        "description": "Complex cases, second opinions, specialized medical concerns"
+      }
+    },
+    "walk_in_hours": {
+      "availability": "Limited walk-in hours for urgent needs",
+      "times": "Monday-Friday 8:00-10:00 AM (first-come, first-served)",
+      "conditions": "Minor illnesses, urgent concerns that cannot wait for regular appointment"
+    }
+  },
+  "patient_portal": {
+    "features": [
+      "View test results",
+      "Request prescription refills", 
+      "Schedule appointments",
+      "Message your provider",
+      "Update personal information",
+      "Pay bills online"
+    ],
+    "access": "Register at www.healthcareplus.com/portal or ask front desk staff",
+    "support": "Portal support available at (555) 123-4570"
+  }
+}
